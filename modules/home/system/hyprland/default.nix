@@ -10,6 +10,7 @@ in
     # Package name        # Description
     # =================================
       bibata-cursors      # Cursor
+      celluloid           # Media player
       grimblast           # Screenshot
       nordzy-cursor-theme # Cursor
       hyprpicker          # Eyedropper
