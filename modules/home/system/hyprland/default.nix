@@ -70,7 +70,7 @@ in
 // (if !builtins.pathExists hyprpaperConfig then
 {
   home.activation.mkHyprpaperConfig =
-    lib.hm.dag.entryBefore [ "checkLinkTargets" ] ''
+    lib.hm.dag.entryAfter [ "writeBoundary" ] ''
       cat <<-EOF > ~/.config/hypr/hyprpaper.conf
       wallpaper {
           monitor =
