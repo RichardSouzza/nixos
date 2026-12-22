@@ -1,6 +1,5 @@
 {
   imports = [
     ./libqalculate
-    ./scooter
   ];
 }

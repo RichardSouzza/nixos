@@ -35,6 +35,7 @@
     nodejs                      # Node.js
     python312                   # Python
   # ===== Sys utils ===================================
+    binutils                    # Binary tools
     fastfetch                   # System informations
     fzf                         # Fuzzy finder
     gtrash                      # Trash manager

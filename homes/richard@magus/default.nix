@@ -3,6 +3,7 @@
 {
   imports = [
     (../. + "/richard@magus/chezmoi")
+    (../. + "/richard@magus/starship")
     (../. + "/richard@magus/zsh")
   ];
 
